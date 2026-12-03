@@ -1,0 +1,32 @@
+body {
+    
+    background-color:rgb(41, 55, 99);
+}
+
+h1 {
+    font-family:Franklin Gothic Medium; 
+    color:white;
+}
+
+h2 {
+    color: white;
+}
+
+h3{
+    color: white;
+}
+
+p {
+    color: white;
+}
+
+.main{
+    text-align: center;
+}
+
+.jurus {
+    max-width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+    color: white;
+}
